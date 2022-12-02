@@ -4,24 +4,24 @@
 > E-Mail: hogejr@mail.uc.edu
 
 ## Co-op Work Experience
-### Backend Developer Intern: IBM, Rochester, MN (1 semester)
+**Backend Developer Intern: IBM, Rochester, MN (1 semester)**
 - Developed new features in the Job Entry Subsystem (JES 2) of IBM Z OS as requested by thousands of customers globally
 - Collaborated with a group of interns to implement a new file system project that identifies and analyzes issues with IBM Z OS by thrashing virtual resources using multithreaded operations
 
-### Full Stack Developer Co-op: RawVoice (1 semester)
+**Full Stack Developer Co-op: RawVoice (1 semester)**
 - Implemented a new, enhanced dashboard based on user feedback for the web based Blubrry podcast application used by over 1 million clients globally
 - Improved stats widgets to give customers better insights into their audiences’ activity
 
-### Frontend Development Intern: The Normandy Group, Blue Ash, OH (2 semesters)
+**Frontend Development Intern: The Normandy Group, Blue Ash, OH (2 semesters)**
 - Led and managed the product development lifecycle of a data warehousing application
 - Designed and developed the UI/UX elements for the above-mentioned application
 
-### Software Developer Co-op: Flooid, Blue Ash, OH (2 semesters)
+**Software Developer Co-op: Flooid, Blue Ash, OH (2 semesters)**
 - Developed algorithms and scripts to automate processes for a point-of-sale application software used by 1000+ customers globally
 - Built CI/CD pipelines using Groovy and Jenkins API to locate and resolve external dependency issues
 - Improved user experience by modernizing the UI elements and layout
 
-### Software Engineer Co-op: EOSYS, Middletown, OH (1 semester)
+**Software Engineer Co-op: EOSYS, Middletown, OH (1 semester)**
 - Programmed a Human Machine Interface (HMI) application using ArchestrA and LogixPro for a Fortune 100 client
 - Created accurate 3D layouts of Programming Logic Controllers (PLC) for a clients’ control panel
 
@@ -51,7 +51,7 @@
 > 
 > Email: marapash@mail.uc.edu 
 
-### Co-op/Project experience
+## Co-op/Project experience
  - **Data Engineering Intern at FanDuel (June 2022 - Present)**
 	- Python, SQL, Docker, AWS (Redshift, S3, Glue, ECR, etc.)
 	- Wrote pipelines to handle/manipulate data for use with advanced analytics for TikTok and GeistM
@@ -72,7 +72,7 @@
 	- Developed parts of infrastructure for event handling automation framework for service tickets
 	- Implemented database migration tool and partitioning scripts to improve database performance
 
-### Skills/Areas of Expertise
+## Skills/Areas of Expertise
 
  - Languages
 	 - Python, C#, SQL, JavaScript
@@ -81,7 +81,7 @@
  - Cloud
 	 - AWS, Azure (certification), Docker
 
-### Areas of interest
+## Areas of interest
 
  - Within computer science
 	 - Data Science/ML/AI
@@ -92,7 +92,7 @@
 	 - Fitness/sports
 	 - Travel
 
-### Project Sought (potential ideas)
+## Project Sought (potential ideas)
 
  - Cloud based digital audio workstation to seamlessly enable collaboration across the internet
  - VSTs for music production

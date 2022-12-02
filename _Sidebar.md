@@ -1,5 +1,3 @@
-[About](https://github.com/17hogeju/film-track/wiki/Home)
-
 ## Project Description
 - [Project Description](https://github.com/17hogeju/film-track/blob/main/Documentation/project_description.md)
 

@@ -3,17 +3,17 @@
 
 ## User Stories and Design Diagrams
 - [User Stories](https://github.com/17hogeju/film-track/blob/main/Documentation/user_stories.md)
-- Design Diagrams
-  - [Level 0]()
-  - [Level 1]()
-  - [Level 2]()
+- [Design Diagrams with Descriptions](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/diagram_descriptions.md)
+  - [Level 0](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/FilmTrack_D0.jpg)
+  - [Level 1](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/FilmTrack_D1.jpg)
+  - [Level 2](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/FilmTrack_D2.jpg)
 
 ## Project Tasks and Timeline
 - [Task List](https://github.com/17hogeju/film-track/blob/main/Documentation/tasklist.md)
 - [Timeline and Effort Matrix](https://github.com/17hogeju/film-track/blob/main/Documentation/milestones_timeline_effort.md)
 
 ## Fall Slideshow Presentation
-- [Fall Slideshow Presentation]()
+- [Fall Slideshow Presentation](https://github.com/17hogeju/film-track/blob/main/Documentation/fall_slideshow_presentation.md)
 
 ## Self-Assessment Essays
 - [Julia Hoge](https://github.com/17hogeju/film-track/blob/main/Documentation/capstone_assessment_Julia-Hoge.md)
@@ -29,4 +29,4 @@
 - [Budget](https://github.com/17hogeju/film-track/blob/main/Documentation/budget.md)
 
 ## Appendix
-- [Appendix]()
+- [Appendix](https://github.com/17hogeju/film-track/blob/main/Documentation/appendix.md)

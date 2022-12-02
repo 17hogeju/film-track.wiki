@@ -1,4 +1,4 @@
-# FilmTrack
+## FilmTrack
 FilmTrack is a mobile application that helps you prioritize what to watch next based off of your TV and film interests and your budget.
 
 ## Abstract

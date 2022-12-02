@@ -1,4 +1,4 @@
-[About](https://github.com/17hogeju/film-track/wiki/About)
+[About](https://github.com/17hogeju/film-track/wiki/Home)
 
 [Project Description](https://github.com/17hogeju/film-track/wiki/Project-Description)
 

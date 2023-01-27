@@ -12,6 +12,9 @@
 - [Task List](https://github.com/17hogeju/film-track/blob/main/Documentation/tasklist.md)
 - [Timeline and Effort Matrix](https://github.com/17hogeju/film-track/blob/main/Documentation/milestones_timeline_effort.md)
 
+## Test Plan
+- [Test Plan](https://github.com/17hogeju/film-track/blob/main/Documentation/test_plan.md)
+
 ## Fall Slideshow Presentation
 - [Fall Slideshow Presentation](https://github.com/17hogeju/film-track/blob/main/Documentation/fall_slideshow_presentation.md)
 

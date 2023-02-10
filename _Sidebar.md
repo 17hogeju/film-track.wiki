@@ -1,6 +1,9 @@
 ## Project Description
 - [Project Description](https://github.com/17hogeju/film-track/blob/main/Documentation/project_description.md)
 
+## User Docs
+- [Getting Started](https://github.com/17hogeju/film-track/blob/main/Documentation/getting_started.md)
+
 ## User Stories and Design Diagrams
 - [User Stories](https://github.com/17hogeju/film-track/blob/main/Documentation/user_stories.md)
 - [Design Diagrams with Descriptions](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/diagram_descriptions.md)

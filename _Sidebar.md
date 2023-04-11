@@ -1,38 +1,38 @@
 ## Project Description
 - [Project Description](https://github.com/17hogeju/film-track/blob/main/Documentation/project_description.md)
 
-## User Docs
-- [Getting Started](https://github.com/17hogeju/film-track/blob/main/Documentation/getting_started.md)
+## User Interface Specification
+- [Figma Wireframes](https://www.figma.com/proto/80S9cQzy83fGzNvvTRJonb/Final-Wireframes?node-id=110-10288&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=110%3A10288)
 
-## User Stories and Design Diagrams
-- [User Stories](https://github.com/17hogeju/film-track/blob/main/Documentation/user_stories.md)
-- [Design Diagrams with Descriptions](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/diagram_descriptions.md)
-  - [Level 0](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/FilmTrack_D0.jpg)
-  - [Level 1](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/FilmTrack_D1.jpg)
-  - [Level 2](https://github.com/17hogeju/film-track/blob/main/Documentation/Design_Diagrams/FilmTrack_D2.jpg)
-
-## Project Tasks and Timeline
-- [Task List](https://github.com/17hogeju/film-track/blob/main/Documentation/tasklist.md)
-- [Timeline and Effort Matrix](https://github.com/17hogeju/film-track/blob/main/Documentation/milestones_timeline_effort.md)
-
-## Test Plan
+## Test Plan and Results
 - [Test Plan](https://github.com/17hogeju/film-track/blob/main/Documentation/test_plan.md)
 
-## Fall Slideshow Presentation
-- [Fall Slideshow Presentation](https://github.com/17hogeju/film-track/blob/main/Documentation/fall_slideshow_presentation.md)
+## User Manual
+- [Getting Started](https://github.com/17hogeju/film-track/blob/main/Documentation/getting_started.md)
+
+## Spring Slideshow Presentation
+- [Spring Slideshow Presentation](https://github.com/17hogeju/film-track/blob/main/Documentation/spring_slideshow_presentation.md)
+
+## Expo Poster
+- [Expo Poster](https>//github.com/17hogeju/film-track/blob/main/Documentation/poster.md)
 
 ## Self-Assessment Essays
+### Initial
 - [Julia Hoge](https://github.com/17hogeju/film-track/blob/main/Documentation/capstone_assessment_Julia-Hoge.md)
 - [Sidath Marapane](https://github.com/17hogeju/film-track/blob/main/Documentation/capstone_assessment_Sidath-Marapane.md)
 - [Jielun Cui](https://github.com/17hogeju/film-track/blob/main/Documentation/capstone_assessment_Jielun-Cui.md)
+### Final
+- [Julia Hoge](https://github.com/17hogeju/film-track/blob/main/Documentation/final_assessment_Julia-Hoge.md)
+- [Sidath Marapane](https://github.com/17hogeju/film-track/blob/main/Documentation/final_assessment_Sidath-Marapane.md)
+- [Jielun Cui](https://github.com/17hogeju/film-track/blob/main/Documentation/final_assessment_Jielun-Cui.md)
 
-## Professional Biographies
-- [Julia Hoge](https://github.com/17hogeju/film-track/blob/main/Documentation/professional_bio_Julia-Hoge.md)
-- [Sidath Marapane](https://github.com/17hogeju/film-track/blob/main/Documentation/professional_bio_Sidath-Marapane.md)
-- [Jielun Cui](https://github.com/17hogeju/film-track/blob/main/Documentation/professional_bio_Jielun-Cui.md)
+## Summary of Hours and Justification
+- [Effort Justification](https://github.com/17hogeju/film-track/blob/main/Documentation/effort_justification.md)
 
-## Budget
+## Summary of Expenses
 - [Budget](https://github.com/17hogeju/film-track/blob/main/Documentation/budget.md)
 
 ## Appendix
 - [Appendix](https://github.com/17hogeju/film-track/blob/main/Documentation/appendix.md)
+
+

@@ -14,7 +14,7 @@
 - [Spring Slideshow Presentation](https://github.com/17hogeju/film-track/blob/main/Documentation/spring_slideshow_presentation.md)
 
 ## Expo Poster
-- [Expo Poster](https>//github.com/17hogeju/film-track/blob/main/Documentation/poster.md)
+- [Expo Poster](https://github.com/17hogeju/film-track/blob/main/Documentation/poster.md)
 
 ## Self-Assessment Essays
 ### Initial
